@@ -16,3 +16,6 @@ More specific details can be found in the EMU class overviews:
 Examples of EMU plugin can be found there:
 * The Ries lab microscope interface: [htSMLM - an EMU plugin](https://github.com/jdeschamps/htSMLM)
 * Other [EMU examples](https://github.com/jdeschamps/EMU-examples)
+
+Building EMU from the source code:
+* [[Building EMU]]

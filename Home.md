@@ -7,8 +7,8 @@ To dive into how to build an EMU plugin for Micro-Manager, you can:
 * explore the [Javadoc](https://jdeschamps.github.io/EMU/)
 
 More specific details can be found in the EMU class overviews:
-* [[ConfigurablePanels]]
-* [[ConfigurableMainFrames]] 
+* [[ConfigurablePanel]]
+* [[ConfigurableMainFrame]] 
 * [[UIProperty]]
 * [[UIParameter]]
 * [[InternalProperty]]
